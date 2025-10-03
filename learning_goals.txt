@@ -1,0 +1,11 @@
+3 goals of learning backend web development
+
+goal 1: become a full stack web developer 
+goal 2 :to study what is git and how to use git .
+goal 3 : to  set up  development envirorment.
+
+
+
+
+
+
